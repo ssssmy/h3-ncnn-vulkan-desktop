@@ -1,0 +1,28 @@
+H3 Studio
+Copyright 2026 H3 Studio contributors
+
+This product is a desktop frontend for the open-source project
+"h3-ncnn-vulkan" by nihui and contributors:
+https://github.com/nihui/h3-ncnn-vulkan
+
+This product includes software developed by third parties.
+Third-party components and their licenses are listed below.
+
+-------------------------------------------------------------------------------
+h3-ncnn-vulkan
+https://github.com/nihui/h3-ncnn-vulkan
+License: Apache License 2.0
+
+-------------------------------------------------------------------------------
+Tauri
+https://github.com/tauri-apps/tauri
+License: Apache License 2.0 OR MIT
+
+-------------------------------------------------------------------------------
+Model weights (not redistributed by this repository)
+MiniMax-H3 converted weights for ncnn Vulkan:
+https://huggingface.co/nihui-szyl/h3-ncnn
+
+Access and use of model checkpoints are subject to the MiniMax H3 Community
+License Agreement and its territory restrictions. This repository does not
+bundle model weights.
